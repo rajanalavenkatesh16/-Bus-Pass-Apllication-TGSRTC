@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TGSRTC Buspass buspass application</title>
+</head>
+<body>
+    <form action="./index2.html"><center><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKLNhZ8ugwTH0HMuUX-_uOQb7m-8CBAWulMg&s" alt="TGRTC Logo" width="200" height="200">
+    <h1>TELANGANA STATE ROAD TRANSPORT CORPORATION <br>GENERAL BUS PASS APPLICATION </h1><hr></center> 
+    <fieldset>
+        
+        <legend><h1>Applicant details*</h1></legend>
+        <center><table align="center" callpadding="10" cellspacing="10">
+            <tr>
+                <td><label for="name">Name*</label>
+                    <input type="text" id="name" name="name" required minlength="20" calspan="2">
+            
+            <td> <label for="father">Father's/Guidance Name:</label>
+            <input type="text" id="father" name="father" required></td>
+            </tr>
+            
+            <tr callpadding="10" cellspacing="10">
+                <td><label for="dob">Date of Birth*:</label>
+                <input type="date" id="dob" name="dob" required></td>
+
+                <td> 
+                    <label for="Gender">Gender*</label>
+                     <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male:</label> 
+                   <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+                </td> 
+                </tr>
+                <tr><td>
+
+                    <label for="name">age as on*</label>
+                    <input type="text area" id="age" name="age" required></td>
+                </td>
+            <td>
+                <label for="number">Adhar number*</label>
+                <input type="number" id="number" name="number" required max></td>
+            </td></tr>
+            <tr><td>
+                <label for="tel">Whatsapp number*</label>
+                <input type="tel" id="whatsapp" name="whatsapp" required maxlength="10">
+            </td>
+        <td>
+            <label for="email">Email ID*</label>
+            <input type="email" id="email" name="email" required>
+        </td></tr>
+<tr>
+    <td> <label for="file">File Upload*</label>
+        <input type="file" id="file" name="file" required aria-multiselectable="true">
+    </td>
+</tr>
+
+    </fieldset> 
+    </table >
+<fieldset>
+    <legend><h1>Residental Adress Details*</h1></legend>
+    <table cellpadding="10" cellspacing="10">
+        <tr><td>
+<label for="adress*">Address*</label>
+<textarea name="adress" id="adress" required rows="4" cols="50"></textarea>
+<td><label value="Distirict">District*</label>
+    <select name="district" id="district">
+        <option value="select" disabled selected>Select</option>
+        <option value="district1">hyderabad</option>
+        <option value="district2">karimnagar</option>
+        <option value="district3">warangal</option>
+</td></tr>
+<tr><td>
+    <label for="Select State">Mandal*</label>
+    <select name="mandal" id="mandal">
+        <option value="select" disabled selected>Select</option>
+    <option value="state1">Telangana</option>
+    <option value="state2">Hyderabad</option>
+    <option value="state3">Siddipet</option>
+    <option value="state4">Warangal</option>
+    </td></tr></select>
+    <tr>
+<td>
+    <label for="name">Pincode*</label>
+    <input type="tel" id="pincode" name="pincode" maxlength="6" required> 
+</td>
+<td>
+   <label for="select village">village*</label>
+   <select name="village" id="village">
+    <option value="select" disabled selected>Select</option>
+    <option value="village1">Hyderabad</option>
+    <option value="village2">karimnagar</option>
+    <option value="village3">warangal</option>
+   </td></select>
+</tr>
+</select></td></tr>
+</fieldset>           
+        </table>
+        <fieldset>
+       
+            <legend><h1>Pass Type Details*</h1></legend>
+                 <table cellpadding="10" cellspacing="10" >
+<label for="state">State*</label>&nbsp; &nbsp; &nbsp;
+<select name="state" id="state" cellpadding="10" callspacing="10">
+    <option value="select" disabled selected>---select---</option>
+    <option value="state1">Telangana</option>
+    <option value="state2">Andhra Pradesh</option>
+    <option value="state3">Karnataka</option>
+    <option value="state4">Tamil Nadu</option>
+</select></tr><br><br>
+
+<label for="pass">Pass Type*</label>&nbsp; &nbsp; &nbsp;
+<select name="pass" id="pass">
+    <option value="disabled" disabled selected>--select pass type--</option>
+    <option value="paas1">GREATER PASS</option>
+    <option value="paas2">GENERAL ORDINARU ROUTE PASS MTLY</option>
+    <option value="paas3">GENERAL METRO EXPRESS ROUTE PASS MTLY</option>
+    <option value="paas4">ORDINARY PASS</option>
+    <option value="paas5">METRO EXPRESS PASS</option>
+    <option value="paas6">METRO DELUXE PASS</option>
+</select><br><br>
+</table>
+        </fieldset>
+
+        <fieldset>
+            <legend><h1>Pyment mode & Pass collection*</h1></legend>
+            <table callpadding="20" cellspacing="20">
+                <tr><td>
+                    <label for="Pymentmode">Pyment Mode*</label>&nbsp;&nbsp;&nbsp;
+            <select name="pyment" id="pyment">&nbsp; &nbsp;&nbsp;
+                <option value="selected pyment method" disabled selected>Select pyment method</option>
+            <option value="pyment1">Pyment at cash counter</option>
+            <option value="pyment2">Online Payment</option>
+            <option value="pyment3">Upi Payment</option>
+            </select>
+                </td></tr>
+            <tr><td colspace="2"> 
+            <label for="delivery">Pass delivery Mode*</label>&nbsp; &nbsp; &nbsp;
+            <select name="delivery" id="delivery">
+                <option value="delivery">Select pass delivery mode</option>
+                <option value="delivery1">at counter</option>
+                <option value="delivery2">at home</option>
+
+            </select> </td></tr>
+            <tr><td>
+            <label for="collect">Center at which we want to collect pass*</label>
+            <select name="city" id="city" >
+                <option value="center1">RTC MOOSAPET - HYD [26-02-2025]</option>
+                <option value="center2">RTC HBHP - HYD [27-02-2025]</option>
+                <option value="center3">RTC BALANAGAR - HYD [28-02-2025]</option>
+                <option value="center4">RTC SR NAGAR - HYD [29-02-2025]</option>
+                <option value="center5">RTC AMEERPET - HYD [30-02-2025]</option>
+                <option value="center6">RTC PUNJAGUTTA - HYD [31-02-2025]</option>
+                <option value="center7">RTC KUKATPALLY - HYD [01-03-2025]</option>
+                <option value="center8">RTC GACHIBOWLI - HYD [02-03-2025]</option>
+                <option value="center9">RTC BHARAT NAGAR -HYD [03-03-2025]</option>
+                <option value="center10">RTC UPPAL -HYD [04-03-2025]</option>
+            </select>
+            </td>
+        </tr>
+            </table>
+        </fieldset>
+        <img src="https://blog-api.capmonster.cloud/uploads/create_captcha_text_captcha_eng_ba2c2601d9.png" alt="choptha" width="100" height="50" aligin="center"><br>
+        <label for="chaptha"></label>
+        <input type="text" id="chaptha" name="Chaptha" placeholder="Enter chaptha" aligin="center"><br>
+        <button>Submit</button>
+
+        </center>
+</form>
+</body>
+</html>
